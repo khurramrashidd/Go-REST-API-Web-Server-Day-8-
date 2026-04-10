@@ -103,5 +103,3 @@ This project is open source and available under the **MIT License**.
 
 **Khurram Rashid** B.Tech Computer Science Engineering  
 Amity University Mumbai
-
-
